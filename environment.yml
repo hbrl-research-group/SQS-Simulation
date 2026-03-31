@@ -1,0 +1,25 @@
+name: sqs-sim-env
+channels:
+  - pytorch
+  - dglteam
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  # Deep Learning Core (CPU/CUDA compatible)
+  - pytorch
+  - dgl
+  # Data & Math
+  - numpy
+  - pandas
+  - tqdm
+  # Materials Science Core
+  - pymatgen
+  - ase
+  - pip:
+      # API and Machine Learning Potentials / Models
+      - mp-api
+      - sevenn
+      - alignn
+      - jarvis-tools
